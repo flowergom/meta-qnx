@@ -1,0 +1,16 @@
+# SPDX-FileCopyrightText: Copyright (c) 2025 Minjae Kim
+# SPDX-License-Identifier: BSD-3-Clause
+
+require conf/templates/common/qnx-common.conf
+
+DISTRO = "qnx-yocto"
+MACHINE = "qemux86-64"
+VARIANT = "${MACHINE}"
+
+# Setting the following variables will enable the use of the QNX toolchain. If not set
+# you will build using gcc built by Yocto. EXTERNAL_TOOLCHAIN must be set to the path
+# where the linaro toolchain exists and should have subdirectories named lib, bin, etc
+
+TCMODE = "external-qnx-sdp"
+# Add SDP location in host machine
+EXTERNAL_TOOLCHAIN = "${BSPDIR}/sdp"

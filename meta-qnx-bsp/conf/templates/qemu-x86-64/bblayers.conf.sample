@@ -1,0 +1,8 @@
+# These are needed in order to make bitbake pick up the includes
+BSPDIR := "${TOPDIR}/.."
+BBPATH := "${TOPDIR}:${BSPDIR}/sources/meta-qnx/"
+
+require meta-qnx-bsp/conf/templates/common/bblayers.conf
+
+# Add an empty list to safisty devtool
+BBLAYERS += ""
